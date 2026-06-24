@@ -1,0 +1,24 @@
+{
+  "entities": {
+    "Report": {
+      "title": "Bug Bounty Report",
+      "description": "A generated bug bounty report.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "description": "Title of the report" },
+        "report": { "type": "string", "description": "Markdown report content" },
+        "project": { "type": "string", "description": "Found project" },
+        "scope": { "type": "string", "description": "Impact scope" },
+        "userId": { "type": "string", "description": "Owner ID" },
+        "createdAt": { "type": "string", "description": "Creation timestamp" }
+      },
+      "required": ["title", "report", "userId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "reports/{reportId}": {
+      "schema": { "$ref": "#/entities/Report" },
+      "description": "User generated bug bounty reports"
+    }
+  }
+}

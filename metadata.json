@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Bounty Flow",
+  "description": "Transforms raw vulnerability notes into a structured professional bug bounty report, highlighting missing elements, bounty estimation, and duplicate risks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
